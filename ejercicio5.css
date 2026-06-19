@@ -1,0 +1,17 @@
+#cabecera {
+    background-color: rgb(118, 248, 153);
+    color: white;
+    text-align: center; 
+    padding: 20px; 
+}
+#cuerpo{ 
+    background-color: rgb(249, 190, 134);
+    color: black;
+    padding: 20px;
+}
+#pie {
+    background-color: rgb(241, 234, 237);
+    color: white;
+    text-align: center; 
+    padding: 10px; 
+} 
